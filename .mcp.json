@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dageno-marketing": {
+      "type": "http",
+      "url": "https://api.dageno.ai/marketing/mcp"
+    }
+  }
+}
