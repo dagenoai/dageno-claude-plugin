@@ -9,5 +9,7 @@
   },
   "homepage": "https://dageno.ai",
   "repository": "https://github.com/dagenoai/dageno-claude-plugin",
-  "license": "Proprietary"
+  "license": "Proprietary",
+  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://dageno.ai/privacy"
 }
