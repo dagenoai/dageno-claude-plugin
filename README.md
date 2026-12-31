@@ -13,15 +13,15 @@ Dageno AI Marketing helps teams understand and improve how their brands appear i
 
 ## Connection and authorization
 
-The plugin connects to Dageno through a hosted MCP server. The first connection requires Dageno login and project authorization. Claude users should complete the Dageno authorization flow and select the project they want to use.
-
-Public website checks may be available before project authorization. Project analysis, private drafts, content creation, reports, and task follow-up require the permissions and plan available to the selected Dageno project.
+The plugin connects to a remote MCP server hosted by Dageno. Public checks may be available before sign-in. For project analysis, private drafts, content creation, reports, and follow-ups, sign in to Dageno through the OAuth prompt and select the project to authorize. Your project permissions and plan determine which actions are available.
 
 ## Data handling
 
-Tool requests and returned results are processed by Dageno. The plugin does not contain API keys, access tokens, or customer credentials. Do not place secrets in prompts or tool arguments.
+When you use a Dageno tool, Claude sends the tool arguments to Dageno. Depending on the task, these may include public URLs, page metadata, article drafts, project identifiers, date ranges, market filters, or content requirements.
 
-Privacy policy: https://www.dageno.ai/legal/privacy-policy
+For a public page check, Dageno fetches the URL you provide. For project tasks, Dageno checks your account and project permissions, processes the request, and returns the result to Claude. Dageno stores task information and results so you can reopen or continue a task.
+
+The plugin files contain no API keys, access tokens, or customer credentials. Do not include secrets in prompts or tool arguments. See the [Dageno Privacy Policy](https://www.dageno.ai/legal/privacy-policy) for details.
 
 ## Support
 
