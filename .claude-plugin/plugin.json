@@ -11,5 +11,19 @@
   "repository": "https://github.com/dagenoai/dageno-claude-plugin",
   "license": "Proprietary",
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.dageno.ai/legal/privacy-policy"
+  "privacyPolicyUrl": "https://www.dageno.ai/legal/privacy-policy",
+  "keywords": [
+    "marketing",
+    "GEO",
+    "AEO",
+    "AI search",
+    "brand visibility",
+    "SEO",
+    "competitor analysis",
+    "content creation",
+    "marketing reports"
+  ],
+  "supportUrl": "https://github.com/dagenoai/dageno-claude-plugin#support",
+  "documentationUrl": "https://docs.dageno.ai/",
+  "termsOfServiceUrl": "https://www.dageno.ai/legal/terms"
 }
