@@ -10,6 +10,6 @@
   "homepage": "https://dageno.ai",
   "repository": "https://github.com/dagenoai/dageno-claude-plugin",
   "license": "Proprietary",
-  "icon": "./icon.png",
-  "privacyPolicyUrl": "https://dageno.ai/privacy"
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.dageno.ai/legal/privacy-policy"
 }
