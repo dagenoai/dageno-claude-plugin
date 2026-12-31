@@ -21,9 +21,13 @@ Public website checks may be available before project authorization. Project ana
 
 Tool requests and returned results are processed by Dageno. The plugin does not contain API keys, access tokens, or customer credentials. Do not place secrets in prompts or tool arguments.
 
-Privacy policy: https://dageno.ai/privacy
+Privacy policy: https://www.dageno.ai/legal/privacy-policy
 
-Support: contact@dageno.ai
+## Support
+
+For help with the plugin, email [contact@dageno.ai](mailto:contact@dageno.ai). Include the action you tried and a redacted error message. Omit credentials, private drafts, and customer data.
+
+[Documentation](https://docs.dageno.ai/) and [Terms of Service](https://www.dageno.ai/legal/terms)
 
 ## Examples
 

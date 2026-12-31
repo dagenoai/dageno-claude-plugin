@@ -6,6 +6,6 @@ When a user invokes a Dageno tool, Claude sends the requested tool arguments to 
 
 Dageno uses the connected account and selected project permissions to process the request. OAuth authorization is handled through Dageno. Tokens are not included in this repository or exposed in plugin configuration.
 
-Users can review Dageno's privacy policy at https://dageno.ai/privacy.
+Users can review Dageno's privacy policy at https://www.dageno.ai/legal/privacy-policy.
 
 Support contact: contact@dageno.ai
